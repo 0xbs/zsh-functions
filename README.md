@@ -7,7 +7,7 @@ A collection of personal zsh shell script functions.
 Clone repository into `~/.zsh/functions`:
 
 ```shell
-git clone https://github.com/0xbs/zsh-functions.git ~/.zsh/functions`
+git clone https://github.com/0xbs/zsh-functions.git ~/.zsh/functions
 ```
 
 Import the functions in `~/.zshrc`:
