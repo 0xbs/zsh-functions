@@ -18,4 +18,5 @@ source ~/.zsh/functions/fixlipsync.zsh
 source ~/.zsh/functions/svg2icns.zsh
 source ~/.zsh/functions/png2icns.zsh
 source ~/.zsh/functions/isousb.zsh
+source ~/.zsh/functions/loc.zsh
 ```
